@@ -1,0 +1,46 @@
+<!DOCTYPE html><html><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>FitMate – Register</title>
+<link rel="stylesheet" href="styles.css"/>
+</head><body>
+
+<header class="app-header">
+  <div class="brand">
+    <img src="img/fitmatelogo.png" alt="FitMate" style="height:40px">
+    <span>FitMate</span>
+  </div>
+  <a class="toplink" href="register.html">Register</a>
+</header>
+<section class="center-wrap">
+  <div class="card">
+    <h1>Create your account</h1>
+    <div class="form-grid">
+      <label>Full name</label>
+      <input class="input" id="fullName" type="text" placeholder="John Doe"/>
+      <label>Email</label>
+      <input class="input" id="email" type="email" placeholder="you@example.com"/>
+      <label>Password</label>
+      <input class="input" id="password" type="password" placeholder="Min 6 characters"/>
+      <label>Confirm password</label>
+      <input class="input" id="confirm" type="password" placeholder="Repeat password"/>
+      <button class="btn btn-primary" id="registerBtn">Create account</button>
+    </div>
+  </div>
+</section>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getAuth, createUserWithEmailAndPassword, updateProfile } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+const firebaseConfig = { apiKey:"AIzaSyDHlCf75JrFPcT-7JDbS5-k4dst2GdZzhc", authDomain:"fitmate-305d9.firebaseapp.com", projectId:"fitmate-305d9" };
+const app = initializeApp(firebaseConfig); const auth = getAuth(app);
+
+registerBtn.addEventListener('click', async () => {
+  if(password.value !== confirm.value){ alert("Passwords don't match"); return; }
+  try{
+    const cred = await createUserWithEmailAndPassword(auth, email.value, password.value);
+    await updateProfile(cred.user, { displayName: fullName.value });
+    location.assign('profile.html');
+  }catch(e){ alert(e.message); }
+});
+</script>
+</body></html>

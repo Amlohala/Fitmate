@@ -1,0 +1,76 @@
+<!DOCTYPE html><html><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>FitMate – Dashboard</title>
+<link rel="stylesheet" href="styles.css"/>
+</head><body>
+<header class="app-header">
+  <div class="brand">
+    <img src="img/fitmatelogo.png" alt="FitMate" style="height:40px;">
+  </div>
+  <a class="toplink" id="logout" href="#">Log out</a>
+</header>
+
+<main class="app">
+  <aside class="sidebar">
+    <div class="sidebrand">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M4 8a3 3 0 1 1 0 6H2v-6h2Z" fill="#ff5a3d"/>
+        <path d="M20 8h2v6h-2a3 3 0 1 1 0-6Z" fill="#ff5a3d"/>
+        <rect x="8.5" y="6" width="3" height="12" rx="1" fill="#ff5a3d"/>
+        <rect x="12.5" y="6" width="3" height="12" rx="1" fill="#ff5a3d"/>
+      </svg>
+      <strong>FitMate</strong>
+    </div>
+    <nav class="nav">
+      <a class="active" href="dashboard.html">Dashboard</a>
+      <a href="plan.html">Workout Plan</a>
+      <a href="plan.html#meal">Meal Plan</a>
+      <a href="profile.html">Profile</a>
+    </nav>
+  </aside>
+
+  <section class="content">
+    <h2>Welcome back</h2>
+    <p style="margin-top:-6px">Here is your fitness overview</p>
+
+    <div class="grid grid-3" style="margin-top:16px">
+      <div class="kpi"><div class="kpi-title">Today's Workout</div><div class="kpi-value" id="todayWorkout">—</div></div>
+      <div class="kpi"><div class="kpi-title">Today's Meal Plan</div><div class="kpi-value" id="todayMeal">—</div></div>
+      <div class="kpi"><div class="kpi-title">Calories</div><div class="kpi-value" id="calories">—</div></div>
+    </div>
+
+    <div class="grid grid-2" style="margin-top:18px">
+      <div class="card">
+        <h3>This Week's Progress</h3>
+        <div class="chart"></div>
+      </div>
+      <div class="card">
+        <h3>Upcoming Workouts</h3>
+        <div class="chart"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getAuth, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+import { getFirestore, doc, getDoc } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+const firebaseConfig = { apiKey:"AIzaSyDHlCf75JrFPcT-7JDbS5-k4dst2GdZzhc", authDomain:"fitmate-305d9.firebaseapp.com", projectId:"fitmate-305d9" };
+const app = initializeApp(firebaseConfig); const auth = getAuth(app); const db = getFirestore(app);
+
+logout.onclick = async (e)=>{ e.preventDefault(); await signOut(auth); location.assign('login.html'); };
+
+onAuthStateChanged(auth, async (user)=>{
+  if(!user){ location.assign('login.html'); return; }
+  const snap = await getDoc(doc(db,"plans", user.uid));
+  if(!snap.exists()){
+    todayWorkout.textContent="No plan"; todayMeal.textContent="No plan"; calories.textContent="—"; return;
+  }
+  const plan = snap.data();
+  todayWorkout.textContent = plan.workouts?.[0] ?? "—";
+  todayMeal.textContent    = plan.meals?.[0] ?? "—";
+  calories.textContent     = (plan.daily_calories ?? "—") + " kcal";
+});
+</script>
+</body></html>

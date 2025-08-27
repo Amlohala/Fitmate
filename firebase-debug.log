@@ -1,0 +1,406 @@
+[debug] [2025-08-25T18:13:47.121Z] ----------------------------------------------------------------------
+[debug] [2025-08-25T18:13:47.124Z] Command:       /usr/local/bin/node /usr/local/bin/firebase serve --only hosting
+[debug] [2025-08-25T18:13:47.124Z] CLI Version:   14.11.2
+[debug] [2025-08-25T18:13:47.124Z] Platform:      darwin
+[debug] [2025-08-25T18:13:47.124Z] Node Version:  v22.17.1
+[debug] [2025-08-25T18:13:47.125Z] Time:          Tue Aug 26 2025 04:13:47 GMT+1000 (Australian Eastern Standard Time)
+[debug] [2025-08-25T18:13:47.125Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-08-25T18:13:47.318Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-08-25T18:13:47.319Z] > authorizing via signed-in user (navjot616213@gmail.com)
+[debug] [2025-08-25T18:13:47.319Z] [iam] checking project fitmate-305d9 for permissions ["firebase.projects.get"]
+[debug] [2025-08-25T18:13:47.319Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:13:47.319Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:13:47.320Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9:testIamPermissions [none]
+[debug] [2025-08-25T18:13:47.320Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9:testIamPermissions x-goog-quota-user=projects/fitmate-305d9
+[debug] [2025-08-25T18:13:47.320Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-08-25T18:13:47.824Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9:testIamPermissions 200
+[debug] [2025-08-25T18:13:47.824Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-08-25T18:13:47.825Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:13:47.825Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:13:47.826Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9 [none]
+[debug] [2025-08-25T18:13:48.581Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9 200
+[debug] [2025-08-25T18:13:48.581Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9 {"projectNumber":"859053141067","projectId":"fitmate-305d9","lifecycleState":"ACTIVE","name":"FitMate","labels":{"firebase":"enabled","firebase-core":"disabled"},"createTime":"2025-07-31T13:13:19.775900Z"}
+[debug] [2025-08-25T18:13:48.584Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:13:48.584Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:13:48.585Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/fitmate-305d9/sites 
+[debug] [2025-08-25T18:13:50.168Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/fitmate-305d9/sites 200
+[debug] [2025-08-25T18:13:50.169Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/fitmate-305d9/sites {"sites":[{"name":"projects/fitmate-305d9/sites/fitmate-305d9","defaultUrl":"https://fitmate-305d9.web.app","type":"DEFAULT_SITE"}]}
+[debug] [2025-08-25T18:13:50.169Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:13:50.170Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:13:50.170Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9/webApps/-/config [none]
+[debug] [2025-08-25T18:13:51.222Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9/webApps/-/config 200
+[debug] [2025-08-25T18:13:51.222Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9/webApps/-/config {"projectId":"fitmate-305d9","appId":"1:859053141067:web:99b2d36b51f02c038871ce","storageBucket":"fitmate-305d9.firebasestorage.app","apiKey":"AIzaSyDHlCf75JrFPcT-7JDbS5-k4dst2GdZzhc","authDomain":"fitmate-305d9.firebaseapp.com","messagingSenderId":"859053141067","measurementId":"G-FJZPD73WEH"}
+[debug] [2025-08-25T18:13:51.235Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:13:51.235Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:13:51.236Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9 [none]
+[debug] [2025-08-25T18:13:51.956Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9 200
+[debug] [2025-08-25T18:13:51.956Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9 {"projectId":"fitmate-305d9","projectNumber":"859053141067","displayName":"FitMate","name":"projects/fitmate-305d9","resources":{"hostingSite":"fitmate-305d9"},"state":"ACTIVE","etag":"1_3a813fe5-7a9a-40fc-a1e0-510f3559b7ed"}
+[info] i  hosting[fitmate-305d9]: Serving hosting files from: public {"metadata":{"emulator":{"name":"hosting"},"message":"Serving hosting files from: \u001b[1mpublic\u001b[22m"}}
+[info] ✔  hosting[fitmate-305d9]: Local server: http://localhost:5005 {"metadata":{"emulator":{"name":"hosting"},"message":"Local server: \u001b[4m\u001b[1mhttp://localhost:5005\u001b[22m\u001b[24m"}}
+[info] i  hosting: ::1 - - [25/Aug/2025:18:14:30 +0000] "GET /login.html HTTP/1.1" 404 149 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [25/Aug/2025:18:14:30 +0000] \"GET /login.html HTTP/1.1\" 404 149 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [25/Aug/2025:18:15:04 +0000] "GET /login.html HTTP/1.1" 404 149 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [25/Aug/2025:18:15:04 +0000] \"GET /login.html HTTP/1.1\" 404 149 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[debug] [2025-08-25T18:15:35.453Z] ----------------------------------------------------------------------
+[debug] [2025-08-25T18:15:35.456Z] Command:       /usr/local/bin/node /usr/local/bin/firebase serve
+[debug] [2025-08-25T18:15:35.456Z] CLI Version:   14.11.2
+[debug] [2025-08-25T18:15:35.456Z] Platform:      darwin
+[debug] [2025-08-25T18:15:35.457Z] Node Version:  v22.17.1
+[debug] [2025-08-25T18:15:35.457Z] Time:          Tue Aug 26 2025 04:15:35 GMT+1000 (Australian Eastern Standard Time)
+[debug] [2025-08-25T18:15:35.457Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-08-25T18:15:35.640Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-08-25T18:15:35.640Z] > authorizing via signed-in user (navjot616213@gmail.com)
+[debug] [2025-08-25T18:15:35.640Z] [iam] checking project fitmate-305d9 for permissions ["firebase.projects.get"]
+[debug] [2025-08-25T18:15:35.641Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:15:35.641Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:15:35.641Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9:testIamPermissions [none]
+[debug] [2025-08-25T18:15:35.642Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9:testIamPermissions x-goog-quota-user=projects/fitmate-305d9
+[debug] [2025-08-25T18:15:35.642Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-08-25T18:15:36.021Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9:testIamPermissions 200
+[debug] [2025-08-25T18:15:36.021Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-08-25T18:15:36.022Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:15:36.022Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:15:36.022Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9 [none]
+[debug] [2025-08-25T18:15:36.710Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9 200
+[debug] [2025-08-25T18:15:36.711Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9 {"projectNumber":"859053141067","projectId":"fitmate-305d9","lifecycleState":"ACTIVE","name":"FitMate","labels":{"firebase":"enabled","firebase-core":"disabled"},"createTime":"2025-07-31T13:13:19.775900Z"}
+[info] 
+[info] === Serving from '/Users/naviamloh/Fitmate'...
+[info] 
+[debug] [2025-08-25T18:15:36.719Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:15:36.719Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:15:36.723Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/fitmate-305d9/sites 
+[debug] [2025-08-25T18:15:36.732Z] defaultcredentials: writing to file /Users/naviamloh/.config/firebase/navjot616213_gmail_com_application_default_credentials.json
+[debug] [2025-08-25T18:15:36.734Z] Setting GAC to /Users/naviamloh/.config/firebase/navjot616213_gmail_com_application_default_credentials.json {"metadata":{"emulator":{"name":"functions"},"message":"Setting GAC to /Users/naviamloh/.config/firebase/navjot616213_gmail_com_application_default_credentials.json"}}
+[debug] [2025-08-25T18:15:36.734Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:15:36.734Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:15:36.734Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9/adminSdkConfig [none]
+[debug] [2025-08-25T18:15:37.330Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9/adminSdkConfig 200
+[debug] [2025-08-25T18:15:37.330Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9/adminSdkConfig {"projectId":"fitmate-305d9","storageBucket":"fitmate-305d9.firebasestorage.app"}
+[debug] [2025-08-25T18:15:37.349Z] Error: listen EADDRINUSE: address already in use ::1:5001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at GetAddrInfoReqWrap.callback (node:net:2206:7)
+    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:134:8)
+[error] 
+[error] Error: An unexpected error has occurred.
+[info] i  hosting: ::1 - - [25/Aug/2025:18:16:39 +0000] "GET /login.html HTTP/1.1" 404 149 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [25/Aug/2025:18:16:39 +0000] \"GET /login.html HTTP/1.1\" 404 149 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[debug] [2025-08-25T18:18:11.083Z] ----------------------------------------------------------------------
+[debug] [2025-08-25T18:18:11.087Z] Command:       /usr/local/bin/node /usr/local/bin/firebase serve --only hosting
+[debug] [2025-08-25T18:18:11.087Z] CLI Version:   14.11.2
+[debug] [2025-08-25T18:18:11.087Z] Platform:      darwin
+[debug] [2025-08-25T18:18:11.087Z] Node Version:  v22.17.1
+[debug] [2025-08-25T18:18:11.088Z] Time:          Tue Aug 26 2025 04:18:11 GMT+1000 (Australian Eastern Standard Time)
+[debug] [2025-08-25T18:18:11.088Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-08-25T18:18:11.281Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-08-25T18:18:11.281Z] > authorizing via signed-in user (navjot616213@gmail.com)
+[debug] [2025-08-25T18:18:11.281Z] [iam] checking project fitmate-305d9 for permissions ["firebase.projects.get"]
+[debug] [2025-08-25T18:18:11.282Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:18:11.282Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:18:11.283Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9:testIamPermissions [none]
+[debug] [2025-08-25T18:18:11.283Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9:testIamPermissions x-goog-quota-user=projects/fitmate-305d9
+[debug] [2025-08-25T18:18:11.283Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-08-25T18:18:11.670Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9:testIamPermissions 200
+[debug] [2025-08-25T18:18:11.670Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-08-25T18:18:11.671Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:18:11.671Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:18:11.671Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9 [none]
+[debug] [2025-08-25T18:18:12.359Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9 200
+[debug] [2025-08-25T18:18:12.359Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9 {"projectNumber":"859053141067","projectId":"fitmate-305d9","lifecycleState":"ACTIVE","name":"FitMate","labels":{"firebase":"enabled","firebase-core":"disabled"},"createTime":"2025-07-31T13:13:19.775900Z"}
+[debug] [2025-08-25T18:18:12.362Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:18:12.363Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:18:12.363Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/fitmate-305d9/sites 
+[debug] [2025-08-25T18:18:13.735Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/fitmate-305d9/sites 200
+[debug] [2025-08-25T18:18:13.736Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/fitmate-305d9/sites {"sites":[{"name":"projects/fitmate-305d9/sites/fitmate-305d9","defaultUrl":"https://fitmate-305d9.web.app","type":"DEFAULT_SITE"}]}
+[debug] [2025-08-25T18:18:13.737Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:18:13.737Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:18:13.737Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9/webApps/-/config [none]
+[debug] [2025-08-25T18:18:14.790Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9/webApps/-/config 200
+[debug] [2025-08-25T18:18:14.791Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9/webApps/-/config {"projectId":"fitmate-305d9","appId":"1:859053141067:web:99b2d36b51f02c038871ce","storageBucket":"fitmate-305d9.firebasestorage.app","apiKey":"AIzaSyDHlCf75JrFPcT-7JDbS5-k4dst2GdZzhc","authDomain":"fitmate-305d9.firebaseapp.com","messagingSenderId":"859053141067","measurementId":"G-FJZPD73WEH"}
+[debug] [2025-08-25T18:18:14.801Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:18:14.802Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:18:14.802Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9 [none]
+[debug] [2025-08-25T18:18:15.429Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9 200
+[debug] [2025-08-25T18:18:15.429Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9 {"projectId":"fitmate-305d9","projectNumber":"859053141067","displayName":"FitMate","name":"projects/fitmate-305d9","resources":{"hostingSite":"fitmate-305d9"},"state":"ACTIVE","etag":"1_3a813fe5-7a9a-40fc-a1e0-510f3559b7ed"}
+[info] i  hosting[fitmate-305d9]: Serving hosting files from: public {"metadata":{"emulator":{"name":"hosting"},"message":"Serving hosting files from: \u001b[1mpublic\u001b[22m"}}
+[info] ✔  hosting[fitmate-305d9]: Local server: http://localhost:5006 {"metadata":{"emulator":{"name":"hosting"},"message":"Local server: \u001b[4m\u001b[1mhttp://localhost:5006\u001b[22m\u001b[24m"}}
+[info] i  hosting: ::1 - - [25/Aug/2025:18:19:41 +0000] "GET /login.html HTTP/1.1" 404 149 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [25/Aug/2025:18:19:41 +0000] \"GET /login.html HTTP/1.1\" 404 149 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[debug] [2025-08-25T18:23:23.135Z] ----------------------------------------------------------------------
+[debug] [2025-08-25T18:23:23.142Z] Command:       /usr/local/bin/node /usr/local/bin/firebase serve --only hosting
+[debug] [2025-08-25T18:23:23.143Z] CLI Version:   14.11.2
+[debug] [2025-08-25T18:23:23.143Z] Platform:      darwin
+[debug] [2025-08-25T18:23:23.143Z] Node Version:  v22.17.1
+[debug] [2025-08-25T18:23:23.144Z] Time:          Tue Aug 26 2025 04:23:23 GMT+1000 (Australian Eastern Standard Time)
+[debug] [2025-08-25T18:23:23.144Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-08-25T18:23:23.338Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-08-25T18:23:23.338Z] > authorizing via signed-in user (navjot616213@gmail.com)
+[debug] [2025-08-25T18:23:23.338Z] [iam] checking project fitmate-305d9 for permissions ["firebase.projects.get"]
+[debug] [2025-08-25T18:23:23.339Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:23:23.339Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:23:23.340Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9:testIamPermissions [none]
+[debug] [2025-08-25T18:23:23.340Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9:testIamPermissions x-goog-quota-user=projects/fitmate-305d9
+[debug] [2025-08-25T18:23:23.340Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-08-25T18:23:24.405Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9:testIamPermissions 200
+[debug] [2025-08-25T18:23:24.405Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-08-25T18:23:24.406Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:23:24.406Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:23:24.406Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9 [none]
+[debug] [2025-08-25T18:23:24.636Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9 200
+[debug] [2025-08-25T18:23:24.637Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9 {"projectNumber":"859053141067","projectId":"fitmate-305d9","lifecycleState":"ACTIVE","name":"FitMate","labels":{"firebase":"enabled","firebase-core":"disabled"},"createTime":"2025-07-31T13:13:19.775900Z"}
+[debug] [2025-08-25T18:23:24.640Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:23:24.640Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:23:24.640Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/fitmate-305d9/sites 
+[debug] [2025-08-25T18:23:26.323Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/fitmate-305d9/sites 200
+[debug] [2025-08-25T18:23:26.323Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/fitmate-305d9/sites {"sites":[{"name":"projects/fitmate-305d9/sites/fitmate-305d9","defaultUrl":"https://fitmate-305d9.web.app","type":"DEFAULT_SITE"}]}
+[debug] [2025-08-25T18:23:26.324Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:23:26.324Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:23:26.324Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9/webApps/-/config [none]
+[debug] [2025-08-25T18:23:27.599Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9/webApps/-/config 200
+[debug] [2025-08-25T18:23:27.600Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9/webApps/-/config {"projectId":"fitmate-305d9","appId":"1:859053141067:web:99b2d36b51f02c038871ce","storageBucket":"fitmate-305d9.firebasestorage.app","apiKey":"AIzaSyDHlCf75JrFPcT-7JDbS5-k4dst2GdZzhc","authDomain":"fitmate-305d9.firebaseapp.com","messagingSenderId":"859053141067","measurementId":"G-FJZPD73WEH"}
+[debug] [2025-08-25T18:23:27.610Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:23:27.610Z] Checked if tokens are valid: true, expires at: 1756147357813
+[debug] [2025-08-25T18:23:27.611Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9 [none]
+[debug] [2025-08-25T18:23:28.366Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9 200
+[debug] [2025-08-25T18:23:28.366Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9 {"projectId":"fitmate-305d9","projectNumber":"859053141067","displayName":"FitMate","name":"projects/fitmate-305d9","resources":{"hostingSite":"fitmate-305d9"},"state":"ACTIVE","etag":"1_3a813fe5-7a9a-40fc-a1e0-510f3559b7ed"}
+[info] i  hosting[fitmate-305d9]: Serving hosting files from: public {"metadata":{"emulator":{"name":"hosting"},"message":"Serving hosting files from: \u001b[1mpublic\u001b[22m"}}
+[info] ✔  hosting[fitmate-305d9]: Local server: http://localhost:5007 {"metadata":{"emulator":{"name":"hosting"},"message":"Local server: \u001b[4m\u001b[1mhttp://localhost:5007\u001b[22m\u001b[24m"}}
+[info] i  hosting: ::1 - - [25/Aug/2025:18:23:49 +0000] "GET /login.html HTTP/1.1" 200 - "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [25/Aug/2025:18:23:49 +0000] \"GET /login.html HTTP/1.1\" 200 - \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [25/Aug/2025:18:23:50 +0000] "GET /styles.css HTTP/1.1" 200 - "http://localhost:5007/login.html" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [25/Aug/2025:18:23:50 +0000] \"GET /styles.css HTTP/1.1\" 200 - \"http://localhost:5007/login.html\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [25/Aug/2025:18:23:50 +0000] "GET /favicon.ico HTTP/1.1" 200 788 "http://localhost:5007/login.html" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [25/Aug/2025:18:23:50 +0000] \"GET /favicon.ico HTTP/1.1\" 200 788 \"http://localhost:5007/login.html\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [25/Aug/2025:18:28:23 +0000] "GET /login.html HTTP/1.1" 200 - "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [25/Aug/2025:18:28:23 +0000] \"GET /login.html HTTP/1.1\" 200 - \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [25/Aug/2025:18:28:24 +0000] "GET /favicon.ico HTTP/1.1" 304 - "http://localhost:5007/login.html" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [25/Aug/2025:18:28:24 +0000] \"GET /favicon.ico HTTP/1.1\" 304 - \"http://localhost:5007/login.html\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [25/Aug/2025:18:28:25 +0000] "GET /login.html HTTP/1.1" 200 - "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [25/Aug/2025:18:28:25 +0000] \"GET /login.html HTTP/1.1\" 200 - \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[debug] [2025-08-25T18:29:25.436Z] ----------------------------------------------------------------------
+[debug] [2025-08-25T18:29:25.444Z] Command:       /usr/local/bin/node /usr/local/bin/firebase serve --only hosting
+[debug] [2025-08-25T18:29:25.444Z] CLI Version:   14.11.2
+[debug] [2025-08-25T18:29:25.444Z] Platform:      darwin
+[debug] [2025-08-25T18:29:25.444Z] Node Version:  v22.17.1
+[debug] [2025-08-25T18:29:25.445Z] Time:          Tue Aug 26 2025 04:29:25 GMT+1000 (Australian Eastern Standard Time)
+[debug] [2025-08-25T18:29:25.445Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-08-25T18:29:25.643Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-08-25T18:29:25.644Z] > authorizing via signed-in user (navjot616213@gmail.com)
+[debug] [2025-08-25T18:29:25.644Z] [iam] checking project fitmate-305d9 for permissions ["firebase.projects.get"]
+[debug] [2025-08-25T18:29:25.644Z] Checked if tokens are valid: false, expires at: 1756147357813
+[debug] [2025-08-25T18:29:25.644Z] Checked if tokens are valid: false, expires at: 1756147357813
+[debug] [2025-08-25T18:29:25.644Z] > refreshing access token with scopes: []
+[debug] [2025-08-25T18:29:25.646Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-08-25T18:29:25.646Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-08-25T18:29:25.951Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-08-25T18:29:25.951Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-08-25T18:29:25.964Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9:testIamPermissions [none]
+[debug] [2025-08-25T18:29:25.964Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9:testIamPermissions x-goog-quota-user=projects/fitmate-305d9
+[debug] [2025-08-25T18:29:25.964Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-08-25T18:29:26.420Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9:testIamPermissions 200
+[debug] [2025-08-25T18:29:26.420Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-08-25T18:29:26.421Z] Checked if tokens are valid: true, expires at: 1756150164951
+[debug] [2025-08-25T18:29:26.421Z] Checked if tokens are valid: true, expires at: 1756150164951
+[debug] [2025-08-25T18:29:26.421Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9 [none]
+[debug] [2025-08-25T18:29:27.135Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9 200
+[debug] [2025-08-25T18:29:27.135Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9 {"projectNumber":"859053141067","projectId":"fitmate-305d9","lifecycleState":"ACTIVE","name":"FitMate","labels":{"firebase":"enabled","firebase-core":"disabled"},"createTime":"2025-07-31T13:13:19.775900Z"}
+[debug] [2025-08-25T18:29:27.139Z] Checked if tokens are valid: true, expires at: 1756150164951
+[debug] [2025-08-25T18:29:27.139Z] Checked if tokens are valid: true, expires at: 1756150164951
+[debug] [2025-08-25T18:29:27.140Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/fitmate-305d9/sites 
+[debug] [2025-08-25T18:29:28.625Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/fitmate-305d9/sites 200
+[debug] [2025-08-25T18:29:28.626Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/fitmate-305d9/sites {"sites":[{"name":"projects/fitmate-305d9/sites/fitmate-305d9","defaultUrl":"https://fitmate-305d9.web.app","type":"DEFAULT_SITE"}]}
+[debug] [2025-08-25T18:29:28.626Z] Checked if tokens are valid: true, expires at: 1756150164951
+[debug] [2025-08-25T18:29:28.626Z] Checked if tokens are valid: true, expires at: 1756150164951
+[debug] [2025-08-25T18:29:28.627Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9/webApps/-/config [none]
+[debug] [2025-08-25T18:29:29.621Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9/webApps/-/config 200
+[debug] [2025-08-25T18:29:29.621Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9/webApps/-/config {"projectId":"fitmate-305d9","appId":"1:859053141067:web:99b2d36b51f02c038871ce","storageBucket":"fitmate-305d9.firebasestorage.app","apiKey":"AIzaSyDHlCf75JrFPcT-7JDbS5-k4dst2GdZzhc","authDomain":"fitmate-305d9.firebaseapp.com","messagingSenderId":"859053141067","measurementId":"G-FJZPD73WEH"}
+[debug] [2025-08-25T18:29:29.630Z] Checked if tokens are valid: true, expires at: 1756150164951
+[debug] [2025-08-25T18:29:29.630Z] Checked if tokens are valid: true, expires at: 1756150164951
+[debug] [2025-08-25T18:29:29.630Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9 [none]
+[debug] [2025-08-25T18:29:30.036Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9 200
+[debug] [2025-08-25T18:29:30.036Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9 {"projectId":"fitmate-305d9","projectNumber":"859053141067","displayName":"FitMate","name":"projects/fitmate-305d9","resources":{"hostingSite":"fitmate-305d9"},"state":"ACTIVE","etag":"1_3a813fe5-7a9a-40fc-a1e0-510f3559b7ed"}
+[info] i  hosting[fitmate-305d9]: Serving hosting files from: public {"metadata":{"emulator":{"name":"hosting"},"message":"Serving hosting files from: \u001b[1mpublic\u001b[22m"}}
+[info] ✔  hosting[fitmate-305d9]: Local server: http://localhost:5002 {"metadata":{"emulator":{"name":"hosting"},"message":"Local server: \u001b[4m\u001b[1mhttp://localhost:5002\u001b[22m\u001b[24m"}}
+[info] i  hosting: ::1 - - [25/Aug/2025:18:29:44 +0000] "GET /favicon.ico HTTP/1.1" 200 788 "http://localhost:5002/login.html" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [25/Aug/2025:18:29:44 +0000] \"GET /favicon.ico HTTP/1.1\" 200 788 \"http://localhost:5002/login.html\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[debug] [2025-08-25T18:32:13.301Z] ----------------------------------------------------------------------
+[debug] [2025-08-25T18:32:13.303Z] Command:       /usr/local/bin/node /usr/local/bin/firebase serve
+[debug] [2025-08-25T18:32:13.304Z] CLI Version:   14.11.2
+[debug] [2025-08-25T18:32:13.304Z] Platform:      darwin
+[debug] [2025-08-25T18:32:13.304Z] Node Version:  v22.17.1
+[debug] [2025-08-25T18:32:13.304Z] Time:          Tue Aug 26 2025 04:32:13 GMT+1000 (Australian Eastern Standard Time)
+[debug] [2025-08-25T18:32:13.305Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-08-25T18:32:13.495Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-08-25T18:32:13.495Z] > authorizing via signed-in user (navjot616213@gmail.com)
+[debug] [2025-08-25T18:32:13.496Z] [iam] checking project fitmate-305d9 for permissions ["firebase.projects.get"]
+[debug] [2025-08-25T18:32:13.496Z] Checked if tokens are valid: true, expires at: 1756150164951
+[debug] [2025-08-25T18:32:13.496Z] Checked if tokens are valid: true, expires at: 1756150164951
+[debug] [2025-08-25T18:32:13.497Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9:testIamPermissions [none]
+[debug] [2025-08-25T18:32:13.497Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9:testIamPermissions x-goog-quota-user=projects/fitmate-305d9
+[debug] [2025-08-25T18:32:13.497Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-08-25T18:32:14.606Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9:testIamPermissions 200
+[debug] [2025-08-25T18:32:14.606Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-08-25T18:32:14.607Z] Checked if tokens are valid: true, expires at: 1756150164951
+[debug] [2025-08-25T18:32:14.607Z] Checked if tokens are valid: true, expires at: 1756150164951
+[debug] [2025-08-25T18:32:14.607Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9 [none]
+[debug] [2025-08-25T18:32:14.871Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9 200
+[debug] [2025-08-25T18:32:14.871Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9 {"projectNumber":"859053141067","projectId":"fitmate-305d9","lifecycleState":"ACTIVE","name":"FitMate","labels":{"firebase":"enabled","firebase-core":"disabled"},"createTime":"2025-07-31T13:13:19.775900Z"}
+[info] 
+[info] === Serving from '/Users/naviamloh/Fitmate'...
+[info] 
+[debug] [2025-08-25T18:32:14.879Z] Checked if tokens are valid: true, expires at: 1756150164951
+[debug] [2025-08-25T18:32:14.879Z] Checked if tokens are valid: true, expires at: 1756150164951
+[debug] [2025-08-25T18:32:14.884Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/fitmate-305d9/sites 
+[debug] [2025-08-25T18:32:14.894Z] defaultcredentials: writing to file /Users/naviamloh/.config/firebase/navjot616213_gmail_com_application_default_credentials.json
+[debug] [2025-08-25T18:32:14.896Z] Setting GAC to /Users/naviamloh/.config/firebase/navjot616213_gmail_com_application_default_credentials.json {"metadata":{"emulator":{"name":"functions"},"message":"Setting GAC to /Users/naviamloh/.config/firebase/navjot616213_gmail_com_application_default_credentials.json"}}
+[debug] [2025-08-25T18:32:14.896Z] Checked if tokens are valid: true, expires at: 1756150164951
+[debug] [2025-08-25T18:32:14.897Z] Checked if tokens are valid: true, expires at: 1756150164951
+[debug] [2025-08-25T18:32:14.897Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9/adminSdkConfig [none]
+[debug] [2025-08-25T18:32:15.731Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9/adminSdkConfig 200
+[debug] [2025-08-25T18:32:15.731Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9/adminSdkConfig {"projectId":"fitmate-305d9","storageBucket":"fitmate-305d9.firebasestorage.app"}
+[debug] [2025-08-25T18:32:16.285Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/fitmate-305d9/sites 200
+[debug] [2025-08-25T18:32:16.285Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/fitmate-305d9/sites {"sites":[{"name":"projects/fitmate-305d9/sites/fitmate-305d9","defaultUrl":"https://fitmate-305d9.web.app","type":"DEFAULT_SITE"}]}
+[debug] [2025-08-25T18:32:16.286Z] Checked if tokens are valid: true, expires at: 1756150164951
+[debug] [2025-08-25T18:32:16.286Z] Checked if tokens are valid: true, expires at: 1756150164951
+[debug] [2025-08-25T18:32:16.286Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9/webApps/-/config [none]
+[debug] [2025-08-25T18:32:17.065Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9/webApps/-/config 200
+[debug] [2025-08-25T18:32:17.065Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9/webApps/-/config {"projectId":"fitmate-305d9","appId":"1:859053141067:web:99b2d36b51f02c038871ce","storageBucket":"fitmate-305d9.firebasestorage.app","apiKey":"AIzaSyDHlCf75JrFPcT-7JDbS5-k4dst2GdZzhc","authDomain":"fitmate-305d9.firebaseapp.com","messagingSenderId":"859053141067","measurementId":"G-FJZPD73WEH"}
+[debug] [2025-08-25T18:32:17.075Z] Checked if tokens are valid: true, expires at: 1756150164951
+[debug] [2025-08-25T18:32:17.075Z] Checked if tokens are valid: true, expires at: 1756150164951
+[debug] [2025-08-25T18:32:17.075Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9 [none]
+[debug] [2025-08-25T18:32:17.732Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9 200
+[debug] [2025-08-25T18:32:17.732Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9 {"projectId":"fitmate-305d9","projectNumber":"859053141067","displayName":"FitMate","name":"projects/fitmate-305d9","resources":{"hostingSite":"fitmate-305d9"},"state":"ACTIVE","etag":"1_3a813fe5-7a9a-40fc-a1e0-510f3559b7ed"}
+[info] i  functions: Watching "/Users/naviamloh/Fitmate/functions" for Cloud Functions... {"metadata":{"emulator":{"name":"functions"},"message":"Watching \"/Users/naviamloh/Fitmate/functions\" for Cloud Functions..."}}
+[info] i  hosting[fitmate-305d9]: Serving hosting files from: public {"metadata":{"emulator":{"name":"hosting"},"message":"Serving hosting files from: \u001b[1mpublic\u001b[22m"}}
+[info] ✔  hosting[fitmate-305d9]: Local server: http://localhost:5003 {"metadata":{"emulator":{"name":"hosting"},"message":"Local server: \u001b[4m\u001b[1mhttp://localhost:5003\u001b[22m\u001b[24m"}}
+[debug] [2025-08-25T18:32:17.870Z] Validating nodejs source
+[warn] ⚠  functions: package.json indicates an outdated version of firebase-functions. Please upgrade using npm install --save firebase-functions@latest in your functions directory. 
+[warn] ⚠  functions: Please note that there will be breaking changes when you upgrade. 
+[debug] [2025-08-25T18:32:18.597Z] > [functions] package.json contents: {
+  "name": "functions",
+  "scripts": {
+    "build": "tsc",
+    "build:watch": "tsc --watch",
+    "serve": "npm run build && firebase emulators:start --only functions",
+    "shell": "npm run build && firebase functions:shell",
+    "start": "npm run shell",
+    "deploy": "firebase deploy --only functions",
+    "logs": "firebase functions:log"
+  },
+  "engines": {
+    "node": "20"
+  },
+  "main": "lib/index.js",
+  "dependencies": {
+    "firebase-admin": "^12.7.0",
+    "firebase-functions": "^5.1.1"
+  },
+  "devDependencies": {
+    "firebase-functions-test": "^3.1.0",
+    "typescript": "^5.7.3"
+  },
+  "private": true,
+  "version": "1.0.0",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "description": ""
+}
+[debug] [2025-08-25T18:32:18.597Z] Building nodejs source
+[debug] [2025-08-25T18:32:18.598Z] Failed to find version of module node: reached end of search path /Users/naviamloh/Fitmate/functions/node_modules
+[warn] ⚠  functions: Your requested "node" version "20" doesn't match your global version "22". Using node@22 from host. 
+[debug] [2025-08-25T18:32:18.599Z] Could not find functions.yaml. Must use http discovery
+[debug] [2025-08-25T18:32:18.605Z] Found firebase-functions binary at '/Users/naviamloh/Fitmate/functions/node_modules/.bin/firebase-functions'
+[info] Serving at port 8721
+
+[error] TypeError: (0 , firebase_functions_1.setGlobalOptions) is not a function
+    at Object.<anonymous> (/Users/naviamloh/Fitmate/functions/lib/index.js:24:43)
+    at Module._compile (node:internal/modules/cjs/loader:1730:14)
+    at Object..js (node:internal/modules/cjs/loader:1895:10)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1487:12)
+    at require (node:internal/modules/helpers:135:16)
+    at loadModule (/Users/naviamloh/Fitmate/functions/node_modules/firebase-functions/lib/runtime/loader.js:40:16)
+
+[debug] [2025-08-25T18:32:18.985Z] Got response code 400; body Failed to generate manifest from function source: TypeError: (0 , firebase_functions_1.setGlobalOptions) is not a function
+[error] ⬢  functions: Failed to load function definition from source: FirebaseError: Functions codebase could not be analyzed successfully. It may have a syntax or runtime error {"metadata":{"emulator":{"name":"functions"},"message":"Failed to load function definition from source: FirebaseError: Functions codebase could not be analyzed successfully. It may have a syntax or runtime error"}}
+[info] i  hosting: ::1 - - [25/Aug/2025:18:32:37 +0000] "GET /register.html HTTP/1.1" 200 - "http://localhost:5003/login.html" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [25/Aug/2025:18:32:37 +0000] \"GET /register.html HTTP/1.1\" 200 - \"http://localhost:5003/login.html\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [25/Aug/2025:21:22:58 +0000] "GET /register.html HTTP/1.1" 200 - "http://localhost:5003/login.html" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [25/Aug/2025:21:22:58 +0000] \"GET /register.html HTTP/1.1\" 200 - \"http://localhost:5003/login.html\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [25/Aug/2025:21:22:58 +0000] "GET /styles.css HTTP/1.1" 200 - "http://localhost:5003/register.html" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [25/Aug/2025:21:22:58 +0000] \"GET /styles.css HTTP/1.1\" 200 - \"http://localhost:5003/register.html\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [25/Aug/2025:21:22:59 +0000] "GET /favicon.ico HTTP/1.1" 200 788 "http://localhost:5003/register.html" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [25/Aug/2025:21:22:59 +0000] \"GET /favicon.ico HTTP/1.1\" 200 788 \"http://localhost:5003/register.html\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [25/Aug/2025:21:24:56 +0000] "GET /profile.html HTTP/1.1" 200 - "http://localhost:5003/login.html" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [25/Aug/2025:21:24:56 +0000] \"GET /profile.html HTTP/1.1\" 200 - \"http://localhost:5003/login.html\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [25/Aug/2025:21:24:56 +0000] "GET /img/fitmatelogo.png HTTP/1.1" 200 22464 "http://localhost:5003/profile.html" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [25/Aug/2025:21:24:56 +0000] \"GET /img/fitmatelogo.png HTTP/1.1\" 200 22464 \"http://localhost:5003/profile.html\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [25/Aug/2025:21:25:24 +0000] "GET /dashboard.html HTTP/1.1" 200 - "http://localhost:5003/profile.html" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [25/Aug/2025:21:25:24 +0000] \"GET /dashboard.html HTTP/1.1\" 200 - \"http://localhost:5003/profile.html\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [25/Aug/2025:21:25:50 +0000] "GET /plan.html HTTP/1.1" 200 788 "http://localhost:5003/dashboard.html" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [25/Aug/2025:21:25:50 +0000] \"GET /plan.html HTTP/1.1\" 200 788 \"http://localhost:5003/dashboard.html\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [25/Aug/2025:21:35:00 +0000] "GET /dashboard.html HTTP/1.1" 200 - "http://localhost:5003/profile.html" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [25/Aug/2025:21:35:00 +0000] \"GET /dashboard.html HTTP/1.1\" 200 - \"http://localhost:5003/profile.html\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [25/Aug/2025:21:35:07 +0000] "GET /login.html HTTP/1.1" - - "http://localhost:5003/dashboard.html" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [25/Aug/2025:21:35:07 +0000] \"GET /login.html HTTP/1.1\" - - \"http://localhost:5003/dashboard.html\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [25/Aug/2025:21:35:07 +0000] "GET /login.html HTTP/1.1" 200 - "http://localhost:5003/dashboard.html" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [25/Aug/2025:21:35:07 +0000] \"GET /login.html HTTP/1.1\" 200 - \"http://localhost:5003/dashboard.html\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [25/Aug/2025:21:36:12 +0000] "GET /register.html HTTP/1.1" 200 - "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [25/Aug/2025:21:36:12 +0000] \"GET /register.html HTTP/1.1\" 200 - \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [25/Aug/2025:21:36:12 +0000] "GET /img/fitmatelogo.png HTTP/1.1" 200 22464 "http://localhost:5002/register.html" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [25/Aug/2025:21:36:12 +0000] \"GET /img/fitmatelogo.png HTTP/1.1\" 200 22464 \"http://localhost:5002/register.html\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [25/Aug/2025:21:36:12 +0000] "GET /favicon.ico HTTP/1.1" 304 - "http://localhost:5002/register.html" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [25/Aug/2025:21:36:12 +0000] \"GET /favicon.ico HTTP/1.1\" 304 - \"http://localhost:5002/register.html\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[debug] [2025-08-25T21:36:24.251Z] Functions emulator received unknown request at path /register.html
+[debug] [2025-08-25T21:36:24.378Z] Functions emulator received unknown request at path /favicon.ico
+[debug] [2025-08-25T21:37:39.686Z] Functions emulator received unknown request at path /register.html
+[debug] [2025-08-25T21:37:52.478Z] Functions emulator received unknown request at path /login.html
+[info] i  hosting: ::1 - - [25/Aug/2025:21:38:00 +0000] "GET /register.html HTTP/1.1" 200 - "http://localhost:5002/login.html" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [25/Aug/2025:21:38:00 +0000] \"GET /register.html HTTP/1.1\" 200 - \"http://localhost:5002/login.html\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[debug] [2025-08-25T21:43:10.765Z] ----------------------------------------------------------------------
+[debug] [2025-08-25T21:43:10.772Z] Command:       /usr/local/bin/node /usr/local/bin/firebase serve
+[debug] [2025-08-25T21:43:10.772Z] CLI Version:   14.11.2
+[debug] [2025-08-25T21:43:10.773Z] Platform:      darwin
+[debug] [2025-08-25T21:43:10.773Z] Node Version:  v22.17.1
+[debug] [2025-08-25T21:43:10.773Z] Time:          Tue Aug 26 2025 07:43:10 GMT+1000 (Australian Eastern Standard Time)
+[debug] [2025-08-25T21:43:10.773Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-08-25T21:43:10.975Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-08-25T21:43:10.976Z] > authorizing via signed-in user (navjot616213@gmail.com)
+[debug] [2025-08-25T21:43:10.976Z] [iam] checking project fitmate-305d9 for permissions ["firebase.projects.get"]
+[debug] [2025-08-25T21:43:10.976Z] Checked if tokens are valid: false, expires at: 1756150164951
+[debug] [2025-08-25T21:43:10.977Z] Checked if tokens are valid: false, expires at: 1756150164951
+[debug] [2025-08-25T21:43:10.977Z] > refreshing access token with scopes: []
+[debug] [2025-08-25T21:43:10.978Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-08-25T21:43:10.978Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-08-25T21:43:11.392Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-08-25T21:43:11.392Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-08-25T21:43:11.408Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9:testIamPermissions [none]
+[debug] [2025-08-25T21:43:11.408Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9:testIamPermissions x-goog-quota-user=projects/fitmate-305d9
+[debug] [2025-08-25T21:43:11.408Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-08-25T21:43:12.851Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9:testIamPermissions 200
+[debug] [2025-08-25T21:43:12.851Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-08-25T21:43:12.853Z] Checked if tokens are valid: true, expires at: 1756161790392
+[debug] [2025-08-25T21:43:12.853Z] Checked if tokens are valid: true, expires at: 1756161790392
+[debug] [2025-08-25T21:43:12.853Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9 [none]
+[debug] [2025-08-25T21:43:13.217Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9 200
+[debug] [2025-08-25T21:43:13.218Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/fitmate-305d9 {"projectNumber":"859053141067","projectId":"fitmate-305d9","lifecycleState":"ACTIVE","name":"FitMate","labels":{"firebase":"enabled","firebase-core":"disabled"},"createTime":"2025-07-31T13:13:19.775900Z"}
+[info] 
+[info] === Serving from '/Users/naviamloh/Fitmate'...
+[info] 
+[debug] [2025-08-25T21:43:13.226Z] Checked if tokens are valid: true, expires at: 1756161790392
+[debug] [2025-08-25T21:43:13.226Z] Checked if tokens are valid: true, expires at: 1756161790392
+[debug] [2025-08-25T21:43:13.229Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/fitmate-305d9/sites 
+[debug] [2025-08-25T21:43:13.235Z] defaultcredentials: writing to file /Users/naviamloh/.config/firebase/navjot616213_gmail_com_application_default_credentials.json
+[debug] [2025-08-25T21:43:13.236Z] Setting GAC to /Users/naviamloh/.config/firebase/navjot616213_gmail_com_application_default_credentials.json {"metadata":{"emulator":{"name":"functions"},"message":"Setting GAC to /Users/naviamloh/.config/firebase/navjot616213_gmail_com_application_default_credentials.json"}}
+[debug] [2025-08-25T21:43:13.236Z] Checked if tokens are valid: true, expires at: 1756161790392
+[debug] [2025-08-25T21:43:13.237Z] Checked if tokens are valid: true, expires at: 1756161790392
+[debug] [2025-08-25T21:43:13.237Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9/adminSdkConfig [none]
+[debug] [2025-08-25T21:43:14.388Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9/adminSdkConfig 200
+[debug] [2025-08-25T21:43:14.388Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/fitmate-305d9/adminSdkConfig {"projectId":"fitmate-305d9","storageBucket":"fitmate-305d9.firebasestorage.app"}
+[debug] [2025-08-25T21:43:14.409Z] Error: listen EADDRINUSE: address already in use ::1:5001
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at GetAddrInfoReqWrap.callback (node:net:2206:7)
+    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:134:8)
+[error] 
+[error] Error: An unexpected error has occurred.
+[info] i  hosting: ::1 - - [25/Aug/2025:21:49:18 +0000] "GET /favicon.ico HTTP/1.1" 304 - "http://localhost:5003/register.html" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [25/Aug/2025:21:49:18 +0000] \"GET /favicon.ico HTTP/1.1\" 304 - \"http://localhost:5003/register.html\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [25/Aug/2025:21:49:47 +0000] "GET /profile.html HTTP/1.1" 200 - "http://localhost:5003/login.html" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [25/Aug/2025:21:49:47 +0000] \"GET /profile.html HTTP/1.1\" 200 - \"http://localhost:5003/login.html\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [25/Aug/2025:22:53:38 +0000] "GET /profile.html HTTP/1.1" 200 - "http://localhost:5003/login.html" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [25/Aug/2025:22:53:38 +0000] \"GET /profile.html HTTP/1.1\" 200 - \"http://localhost:5003/login.html\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [25/Aug/2025:22:53:39 +0000] "GET /favicon.ico HTTP/1.1" 304 - "http://localhost:5003/profile.html" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [25/Aug/2025:22:53:39 +0000] \"GET /favicon.ico HTTP/1.1\" 304 - \"http://localhost:5003/profile.html\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [25/Aug/2025:23:41:17 +0000] "GET /profile.html HTTP/1.1" 200 - "http://localhost:5003/login.html" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [25/Aug/2025:23:41:17 +0000] \"GET /profile.html HTTP/1.1\" 200 - \"http://localhost:5003/login.html\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [25/Aug/2025:23:41:17 +0000] "GET /favicon.ico HTTP/1.1" 304 - "http://localhost:5003/profile.html" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [25/Aug/2025:23:41:17 +0000] \"GET /favicon.ico HTTP/1.1\" 304 - \"http://localhost:5003/profile.html\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [25/Aug/2025:23:41:37 +0000] "GET /dashboard.html HTTP/1.1" 200 - "http://localhost:5003/profile.html" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [25/Aug/2025:23:41:37 +0000] \"GET /dashboard.html HTTP/1.1\" 200 - \"http://localhost:5003/profile.html\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [27/Aug/2025:10:26:40 +0000] "GET /plan.html HTTP/1.1" 304 - "http://localhost:5003/dashboard.html" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [27/Aug/2025:10:26:40 +0000] \"GET /plan.html HTTP/1.1\" 304 - \"http://localhost:5003/dashboard.html\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [27/Aug/2025:10:26:40 +0000] "GET /styles.css HTTP/1.1" 200 - "http://localhost:5003/plan.html" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [27/Aug/2025:10:26:40 +0000] \"GET /styles.css HTTP/1.1\" 200 - \"http://localhost:5003/plan.html\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [27/Aug/2025:10:26:40 +0000] "GET /favicon.ico HTTP/1.1" 304 - "http://localhost:5003/plan.html" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [27/Aug/2025:10:26:40 +0000] \"GET /favicon.ico HTTP/1.1\" 304 - \"http://localhost:5003/plan.html\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [27/Aug/2025:19:37:38 +0000] "GET /register.html HTTP/1.1" 200 - "http://localhost:5003/plan.html" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [27/Aug/2025:19:37:38 +0000] \"GET /register.html HTTP/1.1\" 200 - \"http://localhost:5003/plan.html\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [27/Aug/2025:19:37:38 +0000] "GET /styles.css HTTP/1.1" 200 - "http://localhost:5003/register.html" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [27/Aug/2025:19:37:38 +0000] \"GET /styles.css HTTP/1.1\" 200 - \"http://localhost:5003/register.html\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [27/Aug/2025:19:37:38 +0000] "GET /favicon.ico HTTP/1.1" 304 - "http://localhost:5003/register.html" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [27/Aug/2025:19:37:38 +0000] \"GET /favicon.ico HTTP/1.1\" 304 - \"http://localhost:5003/register.html\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [27/Aug/2025:19:37:43 +0000] "GET /login.html HTTP/1.1" 200 - "http://localhost:5003/plan.html" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [27/Aug/2025:19:37:43 +0000] \"GET /login.html HTTP/1.1\" 200 - \"http://localhost:5003/plan.html\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36\""}}

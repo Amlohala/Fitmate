@@ -1,0 +1,123 @@
+<!DOCTYPE html><html><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>FitMate – AI Plan</title>
+<link rel="stylesheet" href="styles.css"/>
+<style>
+.chat{max-width:760px;margin:18px auto}
+.bubble{background:#fff;border:1px solid var(--ring);border-radius:14px;box-shadow:var(--shadow);padding:14px;margin:10px 0}
+.user{border-left:4px solid var(--brand)}
+.bot{border-left:4px solid #0ea5e9}
+.row{display:flex;gap:10px;margin-top:10px}
+.row .input{flex:1}
+.tag{display:inline-block;background:#eef2f7;border:1px solid var(--ring);border-radius:999px;padding:6px 10px;margin:4px;font-weight:600}
+</style>
+</head><body>
+<header class="app-header">
+  <div class="brand">
+    <img src="img/logo.png" alt="FitMate" style="height:26px">
+    <span>FitMate</span>
+  </div>
+  <a class="toplink" href="dashboard.html">Dashboard</a>
+</header>
+
+<section class="container">
+  <h2>Generate Your Plan (AI)</h2>
+  <p>Answer a few questions and I’ll craft a tailored workout & meal plan.</p>
+
+  <div id="chat" class="chat"></div>
+
+  <div class="row">
+    <input id="msg" class="input" placeholder="Type your preference (e.g., '3 gym days, high-protein, lactose-free')">
+    <button id="send" class="btn btn-primary">Send</button>
+  </div>
+
+  <div style="margin-top:16px">
+    <span class="tag" data-q="I prefer 4 days/week, push-pull-legs">4 days PPL</span>
+    <span class="tag" data-q="Home workouts, no equipment">Home / no equipment</span>
+    <span class="tag" data-q="Vegetarian meals, 2200 kcal target">Vegetarian 2200 kcal</span>
+    <span class="tag" data-q="Knee-friendly, avoid running">Knee-friendly</span>
+  </div>
+
+  <div id="planOut" style="margin-top:22px"></div>
+</section>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getAuth, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+import { getFunctions, httpsCallable } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-functions.js";
+import { getFirestore, doc, setDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+const firebaseConfig = { apiKey:"AIzaSyDHlCf75JrFPcT-7JDbS5-k4dst2GdZzhc", authDomain:"fitmate-305d9.firebaseapp.com", projectId:"fitmate-305d9" };
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const fns  = getFunctions(app);
+const db   = getFirestore(app);
+const makePlan = httpsCallable(fns, "makePlan"); // Cloud Function
+
+const chat = document.getElementById('chat'), msg = document.getElementById('msg'), send = document.getElementById('send');
+const out  = document.getElementById('planOut');
+
+const add = (t, who) => {
+  const div = document.createElement('div');
+  div.className = `bubble ${who}`;
+  div.textContent = t;
+  chat.appendChild(div);
+  chat.scrollTop = chat.scrollHeight;
+};
+
+const qtags = document.querySelectorAll('.tag');
+qtags.forEach(t => t.onclick = () => { msg.value = t.dataset.q; send.click(); });
+
+let transcript = [
+  "You are FitMate Coach. Ask concise follow-up questions to get preferences (days/week, equipment, injuries, diet type, dislikes)."
+];
+
+onAuthStateChanged(auth, user => {
+  if(!user){ location.assign('login.html'); return; }
+  add("Hi! Tell me how many days/week you want to train and any preferences (home/gym, equipment, injuries).", "bot");
+
+  const sendMsg = async () => {
+    const text = msg.value.trim();
+    if(!text) return;
+    add(text, "user"); msg.value="";
+
+    transcript.push(text);
+    send.disabled=true; send.textContent="Thinking…";
+
+    try {
+      const res = await makePlan({ messages: transcript.slice(-10) }); // last exchanges
+      const { reply, plan } = res.data;
+
+      if (reply) {
+        add(reply, "bot");
+        transcript.push(reply);
+      }
+      if (plan) {
+        // render & save
+        out.innerHTML = `
+          <div class="grid grid-2">
+            <div class="kpi"><div class="kpi-title">Calories</div><div class="kpi-value">${plan.daily_calories} kcal</div></div>
+            <div class="kpi"><div class="kpi-title">Macros</div><div class="kpi-value">${plan.macros.protein}P / ${plan.macros.carbs}C / ${plan.macros.fat}F</div></div>
+          </div>
+          <div class="grid grid-2" style="margin-top:14px">
+            <div class="card"><h3>Weekly Split</h3><ol>${plan.days.map(d=>`<li><strong>${d.day}</strong>: ${d.workout}</li>`).join('')}</ol></div>
+            <div class="card"><h3>Meals</h3><ul>${plan.meals.map(m=>`<li><strong>${m.title}</strong> – ${m.details}</li>`).join('')}</ul></div>
+          </div>
+          <div class="card" style="margin-top:14px"><h3>Notes</h3><p>${plan.notes}</p></div>
+        `;
+        await setDoc(doc(db,"plans", user.uid), { latest: { ...plan, created_at: serverTimestamp() } }, { merge:true });
+        await setDoc(doc(db,"users", user.uid), { last_plan_summary: plan.summary }, { merge:true });
+      }
+    } catch (e) {
+      add("Sorry, I couldn’t generate that. " + (e.message || e), "bot");
+      console.error(e);
+    } finally {
+      send.disabled=false; send.textContent="Send";
+    }
+  };
+
+  send.onclick = sendMsg;
+  msg.addEventListener('keydown', e => { if(e.key==='Enter') sendMsg(); });
+});
+</script>
+</body></html>

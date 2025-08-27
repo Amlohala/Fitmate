@@ -1,0 +1,76 @@
+<!DOCTYPE html><html><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>FitMate – Complete Profile</title>
+<link rel="stylesheet" href="styles.css"/>
+</head><body>
+<header class="app-header">
+  <div class="brand">
+    <img src="img/fitmatelogo.png" alt="FitMate" style="height:40px">
+    <span>FitMate</span>
+  </div>
+  <a class="toplink" href="login.html">Login</a>
+</header>
+
+<section class="center-wrap">
+  <div class="card card-lg">
+    <h1>Complete your profile</h1>
+    <div class="form-grid">
+      <label>Gender</label>
+      <div style="display:flex; gap:10px">
+        <button class="btn btn-ghost" type="button" id="maleBtn">Male</button>
+        <button class="btn btn-ghost" type="button" id="femaleBtn">Female</button>
+      </div>
+
+      <label>Age</label><input class="input" id="age" type="number" placeholder="e.g. 23"/>
+      <label>Height (cm)</label><input class="input" id="height" type="number" placeholder="e.g. 170"/>
+      <label>Weight (kg)</label><input class="input" id="weight" type="number" placeholder="e.g. 65"/>
+
+      <label>Select goal</label>
+      <select id="goal" class="input"><option value="">Choose…</option><option>Weight Loss</option><option>Muscle Gain</option><option>Maintain</option></select>
+
+      <label>Activity level</label>
+      <select id="activity" class="input"><option value="">Select…</option><option>Low</option><option>Moderate</option><option>High</option></select>
+
+      <button class="btn btn-primary" id="saveBtn">Save</button>
+      <div id="status" style="color:#b00; white-space:pre-wrap"></div>
+    </div>
+  </div>
+</section>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getAuth, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+import { getFirestore, doc, setDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+const firebaseConfig = { apiKey:"AIzaSyDHlCf75JrFPcT-7JDbS5-k4dst2GdZzhc", authDomain:"fitmate-305d9.firebaseapp.com", projectId:"fitmate-305d9" };
+const app = initializeApp(firebaseConfig); const auth = getAuth(app); const db = getFirestore(app);
+
+let gender = "";
+maleBtn.onclick   = ()=>{ gender="Male";   maleBtn.classList.add('btn-primary'); femaleBtn.classList.remove('btn-primary'); };
+femaleBtn.onclick = ()=>{ gender="Female"; femaleBtn.classList.add('btn-primary'); maleBtn.classList.remove('btn-primary'); };
+
+onAuthStateChanged(auth, (user)=>{
+  if(!user){ location.assign('login.html'); return; }
+  saveBtn.onclick = async () => {
+    const payload = {
+      gender,
+      age: Number(age.value),
+      height_cm: Number(height.value),
+      weight_kg: Number(weight.value),
+      fitness_goal: goal.value,
+      activity_level: activity.value,
+      profile_created: serverTimestamp(),
+      last_updated: serverTimestamp()
+    };
+    if(!payload.gender||!payload.age||!payload.height_cm||!payload.weight_kg||!payload.fitness_goal||!payload.activity_level){
+      status.textContent="Please fill all fields."; return;
+    }
+    try{
+      saveBtn.disabled=true; saveBtn.textContent="Saving…";
+      await setDoc(doc(db,"users",user.uid), payload, { merge:true });
+      location.assign('dashboard.html');
+    }catch(e){ status.textContent = e.message; }
+    finally{ saveBtn.disabled=false; saveBtn.textContent="Save"; }
+  };
+});
+</script>
+</body></html>

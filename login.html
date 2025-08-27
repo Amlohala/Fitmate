@@ -1,0 +1,40 @@
+<!DOCTYPE html><html><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>FitMate – Login</title>
+<link rel="stylesheet" href="styles.css"/>
+</head><body>
+<header class="app-header">
+  <div class="brand">
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 8a3 3 0 1 1 0 6H2v-6h2Zm18 0v6h-2a3 3 0 1 1 0-6h2ZM8.5 6h3v12h-3zM12.5 6h3v12h-3z" fill="#ff5a3d"/></svg>
+    <span>FitMate</span>
+  </div>
+  <a class="toplink" href="register.html">Register</a>
+</header>
+
+<section class="center-wrap">
+  <div class="card">
+    <h1>Welcome back</h1>
+    <div class="form-grid">
+      <label>Email</label>
+      <input class="input" id="email" type="email" placeholder="you@example.com"/>
+      <label>Password</label>
+      <input class="input" id="password" type="password" placeholder="••••••••"/>
+      <button class="btn btn-primary" id="loginBtn">Login</button>
+    </div>
+  </div>
+</section>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getAuth, signInWithEmailAndPassword } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+const firebaseConfig = { apiKey:"AIzaSyDHlCf75JrFPcT-7JDbS5-k4dst2GdZzhc", authDomain:"fitmate-305d9.firebaseapp.com", projectId:"fitmate-305d9" };
+const app = initializeApp(firebaseConfig); const auth = getAuth(app);
+
+document.getElementById('loginBtn').addEventListener('click', async () => {
+  try{
+    await signInWithEmailAndPassword(auth, email.value, password.value);
+    location.assign('profile.html');
+  }catch(e){ alert(e.message); }
+});
+</script>
+</body></html>
